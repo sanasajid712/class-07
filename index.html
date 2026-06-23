@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Backyard Assignment</title>
+    <style>
+        /* --- ASAN RESET AUR FONTS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        /* --- NAVBAR STYLE (TOP NAV) --- */
+        .top-nav {
+            background-color: #ffffff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eeeeee;
+        }
+        .logo-text {
+            font-weight: bold;
+            font-size: 24px;
+            color: #222222;
+        }
+        .menu-items a {
+            text-decoration: none;
+            color: #666666;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+        .menu-items a.blue-text {
+            color: #34a8e2;
+        }
+
+        /* --- HERO SECTION WITH DESK SETUP BACKGROUND --- */
+        .hero-bg-box {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1200') no-repeat center center/cover;
+            padding: 90px 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .hero-inside {
+            max-width: 1100px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .hero-left-content {
+            flex: 1;
+            min-width: 320px;
+            color: #ffffff;
+        }
+        .hero-left-content h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+        .hero-p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #dddddd;
+        }
+        .two-buttons a {
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .btn-cyan {
+            background-color: #34a8e2;
+            color: #ffffff;
+        }
+        .btn-trans {
+            border: 2px solid #ffffff;
+            color: #ffffff;
+        }
+
+        /* --- TRANSPARENT CARD FOR FORM --- */
+        .white-form-card {
+            background-color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 30px;
+            width: 350px;
+            color: #ffffff;
+            border-radius: 4px;
+        }
+        .white-form-card h3 {
+            margin-bottom: 20px;
+        }
+        .white-form-card input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ffffff;
+        }
+        .blue-submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #34a8e2;
+            color: #ffffff;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .lock-text {
+            font-size: 11px;
+            text-align: center;
+            margin-top: 15px;
+            color: #cccccc;
+        }
+
+        /* --- SECTION ONE (MAC & IPAD) --- */
+        .mid-section-one {
+            padding: 70px 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .mid-container {
+            max-width: 1100px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .left-image-side {
+            flex: 1;
+            min-width: 320px;
+        }
+        .left-image-side img {
+            width: 100%;
+            max-width: 480px;
+        }
+        .right-text-side {
+            flex: 1;
+            min-width: 320px;
+        }
+        .right-text-side h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .right-text-side p {
+            color: #666666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .outline-blue-button {
+            text-decoration: none;
+            border: 2px solid #34a8e2;
+            color: #34a8e2;
+            padding: 10px 22px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* --- SECTION TWO (BUSINESSMAN + 4 GRID FEATURES) --- */
+        .bottom-section-two {
+            padding: 70px 40px;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .bottom-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .bottom-header h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+        .bottom-header p {
+            color: #888888;
+        }
+        .bottom-layout {
+            max-width: 1100px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .bottom-image-box {
+            flex: 1;
+            min-width: 300px;
+        }
+        .bottom-image-box img {
+            width: 100%;
+            max-width: 360px;
+        }
+        .four-features-box {
+            flex: 1.5;
+            min-width: 320px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .single-feature-item {
+            display: flex;
+            gap: 15px;
+        }
+        .icon-span {
+            font-size: 22px;
+        }
+        .feat-details h4 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+        .feat-details p {
+            color: #777777;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        /* --- MOBILE SCREEN RESPONSIVE RULES --- */
+        @media (max-width: 768px) {
+            .top-nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .hero-inside, .mid-container, .bottom-layout {
+                flex-direction: column;
+                text-align: center;
+            }
+            .four-features-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-nav">
+        <div class="logo-text">BACKYARD</div>
+        <div class="menu-items">
+            <a href="#" class="blue-text">About</a>
+            <a href="#">Features</a>
+            <a href="#">Download</a>
+            <a href="#">Pricing</a>
+            <a href="#">Reviews</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    <div class="hero-bg-box">
+        <div class="hero-inside">
+            <div class="hero-left-content">
+                <h1>Beautiful High Converting Landing Page</h1>
+                <p class="hero-p">Backyard is a modern and customizable landing page template designed to increase conversion of your product. Backyard is flexible to suit any kind of your business.</p>
+                <div class="two-buttons">
+                    <a href="#" class="btn-cyan">Features</a>
+                    <a href="#" class="btn-trans">Download</a>
+                </div>
+            </div>
+
+            <div class="hero-right-form">
+                <div class="white-form-card">
+                    <h3>GET STARTED</h3>
+                    <form id="sub-form" action="/submit-form" method="POST">
+                        <input type="text" id="username" name="username" placeholder="Your name" required>
+                        <input type="email" id="useremail" name="useremail" placeholder="Email address" required>
+                        <button type="submit" class="blue-submit-btn">SUBSCRIBE</button>
+                    </form>
+                    <p class="lock-text">We will not share your email. Read our privacy policy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mid-section-one">
+        <div class="mid-container">
+            <div class="left-image-side">
+                <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=600" alt="Mockup">
+            </div>
+            <div class="right-text-side">
+                <h2>Optimize performance through advanced targeting solutions</h2>
+                <p>Good marketing makes the company look smart. Great marketing makes the customer feel smart. Never doubt a small group of thoughtful, committed people can change the world.</p>
+                <a href="#" class="outline-blue-button">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-section-two"></div>
+        <div class="bottom-header">
+            <h2>Recreate your ideas and gain more success</h2>
+            <p>Increase your user loyalty by maintaining mutual communication and nurturing your online community.</p>
+        </div>
+
+        <div class="bottom-layout">
+            <div class="bottom-image-box">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=600" alt="Businessman">
+            </div>
+
+            <div class="four-features-box">
+                <div class="single-feature-item">
+                    <span class="icon-span">📋</span>
+                    <div class="feat-details">
+                        <h4>Marketing Strategy</h4>
+                        <p>Good marketing makes the company look smart. Great marketing makes the customer feel smart.</p>
+                    </div>
+                </div>
+                <div class="single-feature-item">
+                    <span class="icon-span">🎓</span>
+                    <div class="feat-details">
+                        <h4>App Monetization</h4>
+                        <p>Content builds relationships. Relationships are built on trust. Trust drives revenue.</p>
+                    </div>
+                </div>
+                <div class="single-feature-item">
+                    <span class="icon-span">🛒</span>
+                    <div class="feat-details">
+                        <h4>Store Optimization</h4>
+                        <p>Never doubt a small group of thoughtful, committed people can change the world.</p>
+                    </div>
+                </div>
+                <div class="single-feature-item">
+                    <span class="icon-span">👥</span>
+                    <div class="feat-details">
+                        <h4>User Management</h4>
+                        <p>Instead of using technology to automate processes, think about using technology.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
